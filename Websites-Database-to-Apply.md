@@ -1,4 +1,4 @@
-# Welcome to the Companies List wiki!
+# Welcome to the Companies wiki!
 
 ## The 50 Biggest Public SaaS Companies in the U.S.
 
