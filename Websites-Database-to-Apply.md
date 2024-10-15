@@ -1,6 +1,5 @@
-# Welcome to the Companies wiki!
 
-## The 50 Biggest Public SaaS Companies in the U.S.
+# The 50 Biggest Public SaaS Companies in the U.S.
 
 |  S.no | Company (Ticker)                         | Market Cap | Website Url |
 |-------|------------------------------------------|------------|-------------|
