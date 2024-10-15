@@ -1,3 +1,5 @@
+Fortune 500 Companies that have office in India
+
 | Company Name           | Website         | Short Description                                                                 | Industry            | Market Size (Revenue) | Offices in India                  | Additional Info                                                                                   |
 |------------------------|-----------------|-----------------------------------------------------------------------------------|----------------------|-----------------------|-----------------------------------|---------------------------------------------------------------------------------------------------|
 | Apple Inc.              | apple.com       | Global leader in consumer electronics, software, and online services.              | Technology           | $394.3B (2022)        | Bengaluru, Hyderabad, Mumbai      | Known for innovation, high-quality design. Apple focuses on software, hardware, and services. Competitive jobs.                    |
