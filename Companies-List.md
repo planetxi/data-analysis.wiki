@@ -54,3 +54,37 @@
 | 48.  |  BILL Holdings, Inc. (BILL)           | $6.0B      |
 | 49.  |  Q2 Holdings, Inc. (QTWO)             | $5.0B      |
 | 50.  |  Box, Inc. (BOX)                      | $4.7B      |
+| 51   | Qualys, Inc. (QLYS)                      | $4.6B      |
+| 52   | Workiva Inc. (WK)                        | $4.4B      |
+| 53   | DigitalOcean Holdings, Inc. (DOCN)       | $4.0B      |
+| 54   | nCino, Inc. (NCNO)                       | $4.0B      |
+| 55   | ZoomInfo Technologies Inc. (ZI)          | $3.7B      |
+| 56   | BlackLine, Inc. (BL)                     | $3.5B      |
+| 57   | Freshworks Inc. (FRSH)                   | $3.5B      |
+| 58   | C3.ai, Inc. (AI)                         | $3.5B      |
+| 59   | JFrog Ltd. (FROG)                        | $3.4B      |
+| 60   | Braze, Inc. (BRZE)                       | $3.2B      |
+| 61   | RingCentral, Inc. (RNG)                  | $3.0B      |
+| 62   | Asana, Inc. (ASAN)                       | $2.7B      |
+| 63   | Paycor HCM, Inc. (PYCR)                  | $2.4B      |
+| 64   | Five9, Inc. (FIVN)                       | $2.3B      |
+| 65   | Appian Corporation (APPN)                | $2.3B      |
+| 66   | Jamf Holding Corp. (JAMF)                | $2.2B      |
+| 67   | Semrush Holdings, Inc. (SEMR)            | $1.9B      |
+| 68   | Sprinklr, Inc. (CXM)                     | $1.8B      |
+| 69   | PagerDuty, Inc. (PD)                     | $1.7B      |
+| 70   | Sprout Social, Inc. (SPT)                | $1.7B      |
+| 71   | LiveRamp Holdings, Inc. (RAMP)           | $1.6B      |
+| 72   | Zuora, Inc. (ZUO)                        | $1.4B      |
+| 73   | Amplitude, Inc. (AMPL)                   | $1.1B      |
+| 74   | Fastly, Inc. (FSLY)                      | $1.0B      |
+| 75   | ZipRecruiter, Inc. (ZIP)                 | $972.5M    |
+| 76   | Yext, Inc. (YEXT)                        | $891.6M    |
+| 77   | Olo Inc. (OLO)                           | $771.6M    |
+| 78   | BigCommerce Holdings, Inc. (BIGC)        | $440.9M    |
+| 79   | Consensus Cloud Solutions, Inc. (CCSI)   | $418.0M    |
+| 80   | Domo, Inc. (DOMO)                        | $285.9M    |
+| 81   | Asure Software, Inc. (ASUR)              | $225.7M    |
+| 82   | Marchex, Inc. (MCHX)                     | $81.7M     |
+| 83   | Bridgeline Digital, Inc. (BLIN)          | $12.3M     |
+| 84   | Verb Technology Company, Inc. (VERB)     | $5.8M      |
