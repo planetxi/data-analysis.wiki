@@ -1,4 +1,4 @@
-The 50 Biggest Public SaaS Companies in the U.S.
+# The 50 Biggest Public SaaS Companies in the U.S.
 
 |  S.no | Company (Ticker)                         | Market Cap | Website Url |
 |-------|------------------------------------------|------------|-------------|
@@ -88,9 +88,9 @@ The 50 Biggest Public SaaS Companies in the U.S.
 | 84   | Verb Technology Company, Inc. (VERB)     | $5.8M      |
 
 
-Fortune 500 Companies
 
-Fortune 500 Companies that have office in India
+
+# Fortune 500 Companies that have offices in India
 
 | Company Name           | Website         | Short Description                                                                 | Industry            | Market Size (Revenue) | Offices in India                  | Additional Info                                                                                   |
 |------------------------|-----------------|-----------------------------------------------------------------------------------|----------------------|-----------------------|-----------------------------------|---------------------------------------------------------------------------------------------------|
